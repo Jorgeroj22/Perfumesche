@@ -1,0 +1,70 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PARFUMCHE | Perfumería Árabe Mayorista</title>
+<meta name="description" content="Descubre PARFUMCHE, tu espacio de perfumería árabe mayorista. Explora nuestro catálogo de fragancias y contacta directamente con nuestro equipo."><meta property="og:title" content="PARFUMCHE | Perfumería Árabe Mayorista"><meta property="og:image" content="/logo.jpg"><link rel="icon" href="/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--b:#520C19;--w:#761B2B;--g:#C9A15A;--c:#E8D6A9;--i:#F8F3EA;--t:#242124;--m:#777078}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.5 Jost,system-ui,sans-serif;background:var(--i);color:var(--t)}h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.2}a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--b);color:var(--c);display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 16px}header img{width:52px;height:52px}header b{font:20px Marcellus,serif;margin-right:auto}nav{display:flex;gap:16px;align-items:center}nav a{text-decoration:none}#menu{display:none}
+button,input,select,textarea,.btn{font:inherit;min-height:44px;border-radius:3px;border:1px solid var(--g);padding:8px 12px;background:#fff;color:var(--t)}button,.btn{cursor:pointer;background:var(--w);color:#fff;text-decoration:none;display:inline-block}button:disabled{opacity:.5}
+.hero{background:#490813;color:var(--c);text-align:center;padding:0 16px 48px}.hero img{width:min(380px,75vw);height:auto}.hero h1{font-size:clamp(26px,5vw,44px);max-width:760px;margin:0 auto 12px}.hero .btn{background:var(--g);color:var(--t)}
+section{max-width:1150px;margin:auto;padding:40px 16px;scroll-margin-top:70px}.center{text-align:center}
+.tools{display:flex;flex-wrap:wrap;gap:8px}.tools input{flex:1 1 220px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:16px}article{background:#fff;border:1px solid var(--c);padding:10px;display:flex;flex-direction:column;gap:4px;min-width:0;overflow-wrap:anywhere}article img,dialog .pic{width:100%;aspect-ratio:1;object-fit:contain}article h3{margin:0;font-size:17px;cursor:pointer}small{color:var(--m)}.price{font-size:20px;color:var(--w)}.row{display:flex;gap:6px;margin-top:auto}.row input{width:64px}.row button{flex:1}
+dialog{width:min(520px,94vw);max-height:90dvh;border:1px solid var(--g);background:var(--i);padding:16px}dialog::backdrop{background:#0008}dialog form>input,dialog form>select,dialog textarea{width:100%;margin-bottom:8px}.line{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--c);padding:8px 0}.line span{flex:1}.line input{width:70px}.x{float:right}.err{color:#a10000}
+footer{background:var(--b);color:var(--c);text-align:center;padding:32px 16px 100px}footer img{width:130px}
+#wa{position:fixed;right:16px;bottom:16px;z-index:6;background:#128C4A;color:#fff;border-radius:40px;padding:14px;display:flex;gap:8px;text-decoration:none;box-shadow:0 3px 10px #0005}svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2}
+@media(max-width:700px){#menu{display:block}nav{display:none;width:100%;flex-direction:column}nav.open{display:flex}#wa span{display:none}}
+</style></head><body>
+<header><img src="/logo.jpg" alt="Logo PARFUMCHE"><b>PARFUMCHE</b><button id="cartBtn">Selección (<span id="count">0</span>)</button><button id="menu" aria-label="Menú">☰</button>
+<nav><a href="#catalogo">Catálogo</a><a href="#" id="acct">PARFUMCHE CLUB</a><a href="https://www.instagram.com/parfum_che21?dmpr=MWNoY24wdmZycGxh" target="_blank" rel="noopener">Instagram</a></nav></header>
+<main><div class="hero"><img src="/logo.jpg" alt="PARFUMCHE, aspirando nuevas metas"><h1>Descubre el mundo de la perfumería árabe</h1><p>Fragancias exclusivas, oportunidades mayoristas y nuevas metas para tu negocio.</p><a class="btn" href="#catalogo">Explorar catálogo</a></div>
+<section class="center"><h2>Tu negocio comienza aquí</h2><p>Invierte en fragancias y descubre nuevas oportunidades de crecimiento.<br><strong>Inversión mínima: $100 por pedido.</strong></p></section>
+<section id="catalogo"><h2>Catálogo de perfumes</h2><div class="tools"><select id="region" aria-label="Zona de entrega"><option value="main">Zona: Caracas</option><option value="pto">Zona: PTO</option></select><input id="search" type="search" placeholder="Nombre, marca o SKU" aria-label="Buscar"><select id="brand" aria-label="Marca"></select><select id="pop" aria-label="Mostrar"><option value="">Todos</option><option value="pop">Populares</option><option>Portátiles</option><option>Muestras</option></select></div><p id="status"></p><div id="grid"></div></section>
+<section class="center"><h2>@parfum_che21</h2><a class="btn" href="https://www.instagram.com/parfum_che21?dmpr=MWNoY24wdmZycGxh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="vertical-align:middle"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg> Síguenos en Instagram</a></section></main>
+<footer><img src="/logo.jpg" alt="PARFUMCHE" loading="lazy"><h2>¿Necesitas ayuda con tu pedido?</h2><p>Estamos aquí para ayudarte y acompañarte en tu compra.</p><a href="https://wa.me/584242998824?s=t" target="_blank" rel="noopener">WhatsApp</a> | <a href="https://www.instagram.com/parfum_che21?dmpr=MWNoY24wdmZycGxh" target="_blank" rel="noopener">Instagram</a></footer>
+<a id="wa" href="https://wa.me/584242998824?s=t" target="_blank" rel="noopener" aria-label="Contáctanos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.500zM9 8c-1 3 3 8 7 7l.5-2-2.5-1-1 1c-1.500-.5-2.500-2-3-3l1-1-1-2z"/></svg><span>CONTÁCTANOS</span></a>
+<dialog id="dlg"><button class="x" aria-label="Cerrar">×</button><div id="box"></div></dialog>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),money=c=>'$'+(c/100).toFixed(2);
+const get=(k,d)=>{try{return JSON.parse(localStorage[k])??d}catch{return d}},put=(k,v)=>{try{localStorage[k]=JSON.stringify(v)}catch{}};
+let region=get('region','main'),cart=get('cart-'+region,{}),P=[],user=null;
+async function api(u,d){const r=await fetch('/api/'+u,d&&{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).catch(()=>{throw Error('Sin conexión. Tu selección sigue guardada.')});const j=await r.json().catch(()=>({error:'El servidor no respondió.'}));if(!r.ok||j.error)throw Error(j.error);return j}
+const save=()=>{put('cart-'+region,cart);$('count').textContent=Object.values(cart).reduce((a,b)=>a+b,0)};
+const clamp=v=>Math.min(999,Math.max(1,parseInt(v)||1));
+const img=(p,c='')=>p.image?`<img class="${c}" src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">`:'';
+const add=p=>`<div class="row"><input type="number" min="1" max="999" value="1" aria-label="Cantidad"><button data-add="${esc(p.sku)}" ${p.available?'':'disabled'}>${p.available?'Agregar':'Agotado'}</button></div>`;
+function show(){const s=$('search').value.toLowerCase(),b=$('brand').value;const L=P.filter(p=>(!b||p.brand===b)&&(!$('pop').value||($('pop').value==='pop'?p.popular:p.category===$('pop').value))&&`${p.name} ${p.brand} ${p.sku}`.toLowerCase().includes(s));
+$('status').textContent=!P.length?'El catálogo aún no está cargado. Escríbenos por WhatsApp.':L.length?`${L.length} productos`:'Sin resultados. Prueba otro nombre, marca o SKU.';
+$('grid').innerHTML=L.map(p=>`<article>${img(p)}<h3><a href="#sku=${encodeURIComponent(p.sku)}">${esc(p.name)}</a></h3><small>${esc(p.brand)} | SKU ${esc(p.sku)}</small><span class="price">${money(p.cents)}</span><small>${esc(p.presentation)}</small>${add(p)}</article>`).join('')}
+async function load(){$('status').textContent='Cargando perfumes…';try{P=await api('products?region='+region);for(const k in cart)if(!P.some(p=>p.sku===k&&p.available))delete cart[k];save();
+$('brand').innerHTML='<option value="">Todas las marcas</option>'+[...new Set(P.map(p=>p.brand).filter(Boolean))].sort().map(b=>`<option>${esc(b)}</option>`).join('');show();route()}catch(e){$('status').textContent=e.message+' Recarga la página.'}}
+const open=h=>{$('box').innerHTML=h;if(!$('dlg').open)$('dlg').showModal()};
+function route(){if(!location.hash.startsWith('#sku='))return;const p=P.find(p=>p.sku===decodeURIComponent(location.hash.slice(5)));if(p)open(`${img(p,'pic')}<h2>${esc(p.name)}</h2><p>${esc(p.brand)} | SKU ${esc(p.sku)} | ${esc(p.presentation)}</p><p class="price">${money(p.cents)}</p><p>${esc(p.description)}</p>${p.notes?`<p><b>Notas:</b> ${esc(p.notes)}</p>`:''}${add(p)}`)}
+function showCart(){const L=P.filter(p=>cart[p.sku]),t=L.reduce((a,p)=>a+p.cents*cart[p.sku],0);
+open(`<h2>Tu selección</h2>${L.map(p=>`<div class="line"><span>${esc(p.name)}<br><small>${money(p.cents)} c/u, subtotal ${money(p.cents*cart[p.sku])}</small></span><input type="number" min="1" max="999" value="${cart[p.sku]}" data-q="${esc(p.sku)}" aria-label="Cantidad"><button data-del="${esc(p.sku)}" aria-label="Quitar">×</button></div>`).join('')||'<p>Aún no has agregado perfumes.</p>'}<h3>Total ${money(t)}</h3>${t&&t<10000?`<p>Te faltan ${money(10000-t)} para el mínimo de $100.</p>`:''}<button id="go" ${t<10000?'disabled':''}>Confirmar pedido</button> ${t?'<button id="clear">Vaciar</button>':''}`)}
+const field=(n,l,x='required')=>`<input name="${n}" placeholder="${l}" aria-label="${l}" ${x}>`;
+async function account(){try{const m=await api('me');user=m.user;
+open(user?`<h2>PARFUMCHE CLUB</h2><p>${esc(user.name)}<br>${esc(user.phone)}</p><p><b>${m.orders.filter(o=>['confirmado','entregado'].includes(o.status)).length}</b> pedidos válidos</p>${m.orders.map(o=>`<div class="line"><span>${o.id}<br><small>${new Date(o.created).toLocaleDateString('es-VE')}, ${o.status}</small></span>${money(o.total)}</div>`).join('')||'<p>Todavía no tienes pedidos.</p>'}<button id="out">Cerrar sesión</button>`
+:`<h2>PARFUMCHE CLUB</h2><p>Entra con tu WhatsApp y contraseña para pedir.</p><form id="auth">${field('phone','Teléfono / WhatsApp','type="tel" required')}${field('password','Contraseña (mínimo 8)','type="password" minlength="8" required')}<p>¿Primera vez? Completa también:</p>${field('name','Nombre y apellido','')}${field('password2','Repite la contraseña','type="password"')}<button value="login">Iniciar sesión</button> <button value="register">Crear cuenta</button><p class="err"></p></form>`)}catch(e){open(esc(e.message))}}
+async function checkout(){const m=await api('me').catch(()=>({}));if(!m.user)return account();
+open(`<h2>Confirmar pedido</h2><form id="order">${field('cedula','Cédula')}${field('name','Nombre y apellido',`required value="${esc(m.user.name)}"`)}${field('phone','Teléfono / WhatsApp',`type="tel" required value="${esc(m.user.phone)}"`)}${field('job','Trabajo (opcional)','')}<select name="delivery" aria-label="Forma de entrega"><option value="tienda">Recogida en tienda</option><option value="domicilio">Envío a domicilio</option><option value="moto">Delivery en moto (hasta 10 km)</option></select>${field('address','Dirección (para envío o delivery)','')}<textarea name="note" placeholder="Nota"></textarea><p>Sin pago en línea. Tu pedido será revisado y confirmado por nuestro equipo.</p><button>Enviar pedido</button><p class="err"></p></form>`)}
+document.onsubmit=async e=>{e.preventDefault();const f=e.target,b=e.submitter,d=Object.fromEntries(new FormData(f)),err=f.querySelector('.err');err.textContent='';
+try{if(f.id==='auth'&&b.value==='register'&&d.password!==d.password2)throw Error('Las contraseñas no coinciden.');f.querySelectorAll('button').forEach(x=>x.disabled=true);
+if(f.id==='auth'){await api(b.value,d);Object.keys(cart).length?showCart():account()}
+else{const items=Object.entries(cart).map(([sku,qty])=>({sku,qty}));const sig=JSON.stringify([region,items]);let k=get('key',{});if(k.sig!==sig){k={sig,id:crypto.randomUUID()};put('key',k)}
+const r=await api('orders',{...d,region,items,key:k.id});cart={};put('key',{});save();open(`<h2>Pedido recibido</h2><p>Número: <b>${esc(r.id)}</b></p><p>Tu pedido será revisado y confirmado por nuestro equipo.</p>`)}}
+catch(x){err.textContent=x.message}f.querySelectorAll('button').forEach(x=>x.disabled=false)};
+document.onclick=async e=>{const t=e.target.closest('button,#acct');if(!t)return;
+if(t.dataset.add){const k=t.dataset.add;cart[k]=Math.min(999,(cart[k]||0)+clamp(t.previousElementSibling.value));save();t.textContent='Agregado ✓';setTimeout(()=>t.textContent='Agregar',1000)}
+else if(t.dataset.del){delete cart[t.dataset.del];save();showCart()}
+else if(t.id==='clear'){cart={};save();showCart()}
+else if(t.id==='cartBtn')showCart();else if(t.id==='go')checkout();
+else if(t.id==='acct'){e.preventDefault();account()}
+else if(t.id==='out'){await api('logout',{});account()}
+else if(t.id==='menu')document.querySelector('nav').classList.toggle('open');
+else if(t.className==='x')$('dlg').close()};
+$('dlg').onclose=()=>{if(location.hash.startsWith('#sku='))history.replaceState(null,'',' ')};
+document.onchange=e=>{const k=e.target.dataset.q;if(k){cart[k]=clamp(e.target.value);save();showCart()}};
+$('search').oninput=$('brand').onchange=$('pop').onchange=show;onhashchange=route;
+$('region').value=region;$('region').onchange=e=>{region=e.target.value;put('region',region);cart=get('cart-'+region,{});load()};save();load();
+</script></body></html>
